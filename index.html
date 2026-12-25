@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jay Prakash Mandal</title>
-<meta name="claude:search" content="Personal portfolio website of a software engineer working on backend and AI systems. Visitors click support tickets and watch a machine resolve them, scroll through results, case studies, experience and contest ratings, and draft an email. Dark petrol ground with pink and paper-coloured raffle tickets. Also called a developer portfolio or resume site.">
+<meta name="claude:search" content="Personal portfolio website of a software engineer working on backend and AI systems. Visitors click support tickets and watch a machine resolve them, scroll through results, case studies, a playable health-quest sample, experience and contest ratings, and draft an email. Dark petrol ground with pink and paper-coloured raffle tickets. Also called a developer portfolio or resume site.">
 <meta name="description" content="Jay Prakash Mandal, software engineer. AI support agents and backend systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
@@ -70,13 +70,13 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 .ctl button{background:var(--ink);color:var(--paper);border:0;box-shadow:inset 0 0 0 1.5px var(--mist);min-height:44px;padding:0 18px;font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:34px 28px}.stage{height:590px;margin-top:14px}.lay.in{clip-path:inset(-22px -400px 45% -400px)}.hero h1{font-size:clamp(46px,13.5vw,92px)}}
 </style>
-<header class="top"><div class="wrap"><a href="#home">Jay Mandal</a><nav aria-label="Sections"><a href="#work" class="k">Work</a><a href="#experience">Experience</a><a href="#contests">Contests</a><a href="#contact" class="k">Contact</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="#home">Jay Mandal</a><nav aria-label="Sections"><a href="#work" class="k">Work</a><a href="#arise">Project</a><a href="#experience">Experience</a><a href="#contests">Contests</a><a href="#contact" class="k">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap">
 <div>
 <h1 id="name"><span>Jay</span><span>Prakash</span><span>Mandal</span></h1>
 <p class="lead">I build AI agents and backend systems that resolve support tickets in minutes instead of hours.</p>
-<p class="sub">Software engineer at Curefit, India</p>
+<p class="sub">Software engineer at Curefit, Bengaluru</p>
 <div class="acts"><a class="btn" href="#contact">Get in touch</a><a class="btn line" id="resume" target="_blank" rel="noopener" hidden>View resume</a><a class="btn line" href="https://github.com/heisenberg2048" target="_blank" rel="noopener">GitHub</a></div>
 </div>
 <div class="stage" id="stage" role="group" aria-label="Simulated support tickets being resolved">
@@ -104,6 +104,7 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 <li><strong data-k="t" data-a="1800" data-b="20">20 min</strong><div><p><b>Closing a ticket.</b> It used to take 30 hours.</p><div class="bar"><i style="--v:.011"></i></div></div></li>
 <li><strong data-k="p" data-a="45" data-b="75">75%</strong><div><p><b>Resolved automatically.</b> Up from 45% before the AI agents.</p><div class="bar"><i style="--v:.75"></i></div></div></li>
 <li><strong data-k="n" data-a="60" data-b="80">80</strong><div><p><b>Customer satisfaction (CSAT).</b> It started below 60.</p><div class="bar"><i style="--v:.8"></i></div></div></li>
+<li><strong data-k="c" data-a="0" data-b="90">90% less</strong><div><p><b>Cost of the AI support agent.</b> The bar shows what's left of the original bill.</p><div class="bar"><i style="--v:.1"></i></div></div></li>
 </ul></div></section>
 
 <style>
@@ -123,7 +124,7 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 <section class="work" id="work"><div class="wrap"><h2>Three systems I'm proud of</h2></div>
 <article class="case"><div class="wrap in2"><div><h3>AI agents that settle support requests</h3>
 <p>Support agents for missed-class queries, membership start-date edits and device deregistration.</p>
-<ul class="pt"><li>Cut human agents' handling time by 50%</li><li>Took automated resolution from under half of tickets to three in four</li></ul></div>
+<ul class="pt"><li>Cut human agents' handling time by 50%</li><li>Brought running costs down with token caching and evals across several models</li></ul></div>
 <figure><svg viewBox="0 0 440 440" data-d="agents" role="img" aria-label="A customer message goes to an AI agent, which handles no-shows, start dates or devices, and the ticket is resolved"></svg></figure></div></article>
 <article class="case"><div class="wrap in2"><div><h3>One backend behind every support ticket</h3>
 <p>I designed the backend for all ticketing workflows and connected it to Sprinklr through APIs and webhooks.</p>
@@ -136,6 +137,36 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 </section>
 
 <style>
+.ar{background:#1a4f4d}
+.ar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.ar p{margin-top:18px;max-width:34em;font-size:18px}.ar .acts{align-items:center}
+.ar .pt{margin-top:22px;display:grid;gap:10px;max-width:34em}
+.ar .pt li{padding-left:24px;position:relative}.ar .pt li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:8px;background:var(--pink)}
+.game{background:var(--deep);padding:clamp(20px,3vw,40px)}
+.lvl{display:flex;align-items:center;gap:clamp(18px,3vw,34px);margin-bottom:26px}
+.lvl svg{width:clamp(112px,13vw,156px);flex:none;overflow:visible}
+.lvl text{font:900 58px var(--show);text-anchor:middle;dominant-baseline:central;fill:var(--paper)}
+#ring{transition:stroke-dashoffset .6s cubic-bezier(.3,1.3,.5,1)}
+.lvl b{font:800 clamp(24px,2.8vw,34px)/1.05 var(--show);display:block}.lvl span{color:var(--mist);display:block;margin-top:8px}
+.quest{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 14px;align-items:center;width:100%;text-align:left;padding:15px 18px;margin-top:10px;background:var(--raise);color:var(--paper);border:0;font:600 17px/1.3 "Instrument Sans",sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.quest:hover{background:#205654}
+.quest i{width:28px;height:28px;border:2.5px solid var(--mist);display:grid;place-items:center}
+.quest i svg{width:18px;transform:scale(0);transition:transform .3s cubic-bezier(.3,2,.5,1)}
+.quest small{display:block;font-size:14px;font-weight:450;color:var(--mist);margin-top:2px}
+.quest[aria-pressed=true]{background:var(--paper);color:var(--deep)}.quest[aria-pressed=true] small{color:#3f5f5e}
+.quest[aria-pressed=true] i{background:var(--pink);border-color:var(--deep)}.quest[aria-pressed=true] i svg{transform:none}
+.game .sm{font-size:14px;color:var(--mist);margin-top:16px}
+@media(max-width:860px){.ar .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ar band" id="arise"><div class="wrap"><div><h2>Arise turns your health data into a game</h2>
+<p>My own project: a web, Android and iOS app where real activity completes daily quests, earns XP and raises your character's level.</p>
+<ul class="pt"><li>Combines Fitbit, Apple Health and Strava, and picks one source when they overlap, so XP never counts twice</li><li>Google sign-in, with each person's data kept separate on web and mobile</li><li>Built with React, Node.js, Express.js, MongoDB and Flutter</li></ul>
+<div class="acts"><a class="btn" href="https://arise-shadow-system.onrender.com/" target="_blank" rel="noopener">Open Arise</a></div><p style="font-size:15px;margin-top:12px">It can take a minute to wake up on the first visit.</p></div>
+<div class="game" role="group" aria-label="Sample daily quests"><div class="lvl"><svg viewBox="0 0 150 150" aria-hidden="true"><circle cx="75" cy="75" r="64" fill="none" stroke="#17403f" stroke-width="13"/><circle id="ring" cx="75" cy="75" r="64" fill="none" stroke="#ff8494" stroke-width="13" pathLength="100" stroke-dasharray="100" stroke-dashoffset="40" transform="rotate(-90 75 75)"/><text id="lv" x="75" y="77">4</text></svg><div role="status"><b id="lt">Level 4</b><span id="xp">120 of 200 XP</span></div></div>
+<div id="quests"></div><p class="sm">A small sample made for this page, not the real app. Tick off the quests.</p></div>
+</div></section>
+
+<style>
 .tl{position:relative;margin-top:clamp(36px,5vw,64px)}
 .tl>li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px clamp(24px,4vw,64px);padding:0 0 clamp(44px,5vw,72px) 44px;position:relative}
 .tl>li:last-child{padding-bottom:0}
@@ -146,24 +177,24 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 .jobs b{display:block;font-size:18px;margin-bottom:3px}
 .tool{margin-top:clamp(52px,7vw,88px);border-top:2px solid var(--deep);padding-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px}
 .tool dt{font-weight:700;margin-bottom:4px}
+.jobs li:only-child{grid-column:1/-1;max-width:34em}
 @media(max-width:860px){.tl>li{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.jobs{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="paper band" id="experience"><div class="wrap">
 <h2>Two internships, then a full-time seat</h2>
 <ul class="tl" id="tl"><li class="rail" aria-hidden="true" style="padding:0;display:block"><i></i></li>
 <li><div><h3>Software engineer</h3><time>Curefit, July 2025 to now</time></div><ul class="jobs">
-<li><b>Operations ticketing agent</b>Creates tickets from plain-language queries and tags the right team, so gym issues reach someone who can fix them.</li>
-<li><b>Sprinklr AI assistant</b>Uses internal APIs, operating procedures and n8n automation to resolve customer queries at scale.</li>
-<li><b>Camera access approvals</b>A role-based flow that replaced WhatsApp and email requests and removed manual IT work.</li>
+<li><b>Partner settlement engine</b>I own delivery end to end, from stakeholders to backend: automated revenue-share settlements for personal training at 100 centres, with configurable rate cards. Set to replace manual Excel work.</li>
+<li><b>B2B class booking</b>I own delivery end to end: class booking for partner gyms, with waitlist, cutoff and no-show rules. Set to replace coordination over WhatsApp.</li>
+<li><b>Operations ticketing agent</b>Turns issues customers report into 2,300 operations tickets a month and tags the team that should fix each one.</li>
 <li><b>Support policy revamp</b>Led the backend move from pause days to a system-pause model, preventing revenue leakage.</li></ul></li>
 <li><div><h3>Software engineer intern</h3><time>Curefit, January to July 2025</time></div><ul class="jobs">
-<li><b>Energy management APIs</b>Shared class schedules, ideal temperatures and utilisation with 75F, so Cult centres control their climate automatically.</li>
-<li><b>Identity migration</b>Led the internal ops platform's switch from email to user ID, so accounts no longer fail when an email changes.</li></ul></li>
+<li><b>Unified ticketing backend</b>Designed the system behind every support ticket, including its Sprinklr integration.</li>
+<li><b>Energy management APIs</b>Matched temperature, humidity and CO₂ data from three vendors with class schedules, so 100+ centres control their climate automatically.</li></ul></li>
 <li><div><h3>Software engineer intern</h3><time>Curefit, May to July 2024</time></div><ul class="jobs">
-<li><b>Ticket de-duplication</b>Issue templates and matching logic that cut duplicate tickets by 60%.</li>
-<li><b>Asset-level ticketing</b>Connected gym equipment to its maintenance tickets and running costs.</li></ul></li>
+<li><b>Ticket de-duplication</b>Built issue templates and matching logic for the internal ticketing platform, cutting duplicate tickets by 60%.</li></ul></li>
 <li><div><h3>B.Tech in Information Technology</h3><time>IIIT Allahabad, 2021 to 2025</time></div><p>Graduated with a CGPA of 8.86.</p></li></ul>
-<dl class="tool"><div><dt>Languages</dt><dd>Java, Python, C++, JavaScript, TypeScript, SQL</dd></div><div><dt>Backend</dt><dd>Spring Boot, Node.js, Express.js, REST APIs, webhooks, JDBC</dd></div><div><dt>AI</dt><dd>LangChain, Langfuse, AI agents, prompt engineering, agent evaluation</dd></div><div><dt>Data and tools</dt><dd>MySQL, MongoDB, Git, GitHub, n8n, Sprinklr</dd></div></dl>
+<dl class="tool"><div><dt>Languages</dt><dd>Java, Python, C++, JavaScript, TypeScript, SQL</dd></div><div><dt>Backend</dt><dd>Spring Boot, Node.js, Express.js, REST APIs, webhooks</dd></div><div><dt>AI</dt><dd>LangChain, Langfuse, AI agents, token caching, prompt engineering, agent evaluation</dd></div><div><dt>Data, cloud and tools</dt><dd>MySQL, MongoDB, Redis, GCP, Kubernetes, Git, GitHub, n8n, Sprinklr</dd></div></dl>
 </div></section>
 
 <style>
@@ -179,11 +210,11 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 @media(max-width:760px){.stub{grid-template-columns:minmax(0,1fr)}.stub .m{grid-template-columns:minmax(0,1fr)}.stub .t{border-left:0;border-top:3px dashed var(--ink);padding-block:14px;transform-origin:0 0}.stub:hover .t{transform:translateY(6px) rotate(1.5deg)}}
 </style>
 <section class="band" id="contests"><div class="wrap">
-<h2>I also solve problems against the clock</h2><p class="note">Contest ranks below are global, in fields of more than 20,000 people.</p>
+<h2>I also solve problems against the clock</h2><p class="note">Best ranks are global, in contests with more than 20,000 people.</p>
 <div class="cp">
-<a class="stub" href="https://leetcode.com/u/__ITACHI/" target="_blank" rel="noopener"><div class="m"><div><span>LeetCode Knight, top 2.35% worldwide</span><strong data-n="2012">2012</strong></div><p>Ranked 590, 1036 and 1071 in weekly and biweekly contests.</p></div><div class="t">See LeetCode</div></a>
-<a class="stub" href="https://www.codechef.com/users/itsjay_987" target="_blank" rel="noopener"><div class="m"><div><span>CodeChef 4-star</span><strong data-n="1815">1815</strong></div><p>Ranked 60 in Div 3, and 158 and 256 in Div 2.</p></div><div class="t">See CodeChef</div></a>
-<a class="stub" href="https://codeforces.com/profile/Itachi_0f_the_Sharingan" target="_blank" rel="noopener"><div class="m"><div><span>Codeforces Specialist</span><strong data-n="1516">1516</strong></div><p>Ranked 573 in Div 3, and 1085 and 1180 in Div 2.</p></div><div class="t">See Codeforces</div></a>
+<a class="stub" href="https://leetcode.com/u/__ITACHI/" target="_blank" rel="noopener"><div class="m"><div><span>LeetCode Knight, top 2.35% worldwide</span><strong data-n="2012">2012</strong></div><p>Best contest rank: 590.</p></div><div class="t">See LeetCode</div></a>
+<a class="stub" href="https://www.codechef.com/users/itsjay_987" target="_blank" rel="noopener"><div class="m"><div><span>CodeChef 4-star</span><strong data-n="1815">1815</strong></div><p>Best contest rank: 60, in Div 3.</p></div><div class="t">See CodeChef</div></a>
+<a class="stub" href="https://codeforces.com/profile/Itachi_0f_the_Sharingan" target="_blank" rel="noopener"><div class="m"><div><span>Codeforces Specialist</span><strong data-n="1516">1516</strong></div><p>Best contest rank: 573, in Div 3.</p></div><div class="t">See Codeforces</div></a>
 </div></div></section>
 
 <style>
@@ -206,7 +237,7 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 <div class="keep" id="keep"><svg viewBox="0 0 84 76" aria-hidden="true"><path d="M8 8 30 30h24L76 8" stroke="#ff8494" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M28 28h28v30H28z" fill="#ff8494"/><path d="M34 56v18M50 56v18" stroke="#081c1f" stroke-width="10"/><circle cx="42" cy="14" r="11" fill="#f5eddd"/></svg></div>
 <button class="ball" id="ball" aria-label="Take a penalty"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="22" fill="#f5eddd"/><path d="m28 18 10 7-4 12H22l-4-12zM28 6v12M38 25l11-4M34 37l7 9M22 37l-7 9M18 25 7 21" fill="#081c1f" stroke="#081c1f" stroke-width="2.5"/></svg></button>
 <output id="score">Click the ball to take a penalty</output></div>
-<div class="cap"><h3>Vice-captain, IIITA football team</h3><p>Helped lead the side in inter-college tournaments, from match strategy to mentoring players.</p></div></div>
+<div class="cap"><h3>Vice-captain, IIITA football team</h3><p>Co-led the team in inter-college tournaments, managing strategy and mentoring players.</p></div></div>
 <ul class="wins"><li><h3>Won Fitathlon 3.0</h3><p>Cult.fit's company-wide AI innovation hackathon.</p><a href="https://www.linkedin.com/posts/cult.fit_fitathlon-30-activity-7338469939516792832--_Bd" target="_blank" rel="noopener">Read the announcement</a></li>
 <li><h3>Won Out of Context</h3><p>A design hackathon against colleges from across the northern region.</p><a href="https://www.instagram.com/p/CynXskDrMnP/" target="_blank" rel="noopener">See the post</a></li>
 <li><h3>Ran the fest's media team</h3><p>Headed social campaigns, event promotion and content strategy for IIITA's cultural fest.</p></li></ul></div>
@@ -277,8 +308,8 @@ if (move) {
     ScrollTrigger.create({ trigger: li, start: 'top 82%', end: 'top 58%', scrub: true, onUpdate: t => show(t.progress), onRefresh: t => show(t.progress) });
     function show(p) {
       const v = k === 't' ? a * Math.pow(b / a, p) : a + (b - a) * p;
-      s.textContent = k === 't' ? time(v) : Math.round(v) + (k === 'p' ? '%' : '');
-      i.style.setProperty('--v', k === 't' ? v / a : v / 100);
+      s.textContent = k === 't' ? time(v) : Math.round(v) + ({ p: '%', c: '% less' }[k] || '');
+      i.style.setProperty('--v', k === 't' ? v / a : k === 'c' ? 1 - v / 100 : v / 100);
     }
   });
 
@@ -310,7 +341,7 @@ const T = [
   ['Device', 'New phone! Please remove my old one.', ['Finding the old device', 'Deregistering it']],
   ['Gym issue', 'Treadmill 4 is making a grinding noise.', ['Working out who fixes this', 'Tagging the maintenance team']],
   ['Gym issue', 'Treadmill 4 again. Still grinding.', ['Seen this one before', 'Merging the duplicate']],
-  ['Camera access', 'I need camera access for my centre.', ['Checking the role', 'Sending it for approval']]
+  ['Gym issue', 'No hot water in the showers today.', ['Working out who fixes this', 'Tagging the right team']]
 ];
 const stage = $('stage'), IN = $('layIn'), OUT = $('layOut'), W = 264, H = 112;
 const spots = [[.02,.02,-7],[.96,.05,6],[.3,.17,3],[.9,.3,-5],[.04,.32,5]];
@@ -368,6 +399,22 @@ document.addEventListener('visibilitychange', () => plan(900));
 let lastW = stage.clientWidth;
 addEventListener('resize', () => { if (stage.clientWidth === lastW) return; lastW = stage.clientWidth;
   queue.forEach(t => put(t.el, spotXY(spots[t.si]))); if (G) pile.forEach(p => G.set(p, { x: (lastW - W) / 2 })); });
+
+/* ---------- Arise sample: ticking quests earns XP ---------- */
+const Q = [['Walk 8,000 steps', 'From Apple Health', 40], ['Run 5 km', 'On Strava and Fitbit, counted once', 50], ['Sleep 7 hours', 'From Fitbit', 30]];
+$('quests').innerHTML = Q.map(q => `<button class="quest" aria-pressed="false"><i><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9 4 5 8-10" fill="none" stroke="#081c1f" stroke-width="3"/></svg></i><span>${q[0]}<small>${q[1]}</small></span><span>+${q[2]} XP</span></button>`).join('');
+const quests = [...document.querySelectorAll('.quest')];
+let level = 4;
+quests.forEach(b => b.onclick = () => {
+  b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  const total = 120 + Q.reduce((n, q, i) => n + (quests[i].getAttribute('aria-pressed') === 'true' ? q[2] : 0), 0);
+  const now = 4 + Math.floor(total / 200), left = total % 200;
+  $('ring').style.strokeDashoffset = 100 - left / 2;
+  $('lv').textContent = now; $('xp').textContent = `${left} of 200 XP`;
+  $('lt').textContent = now > 4 ? 'Level up!' : 'Level 4';
+  if (move && now > level) G.fromTo('#lv', { scale: 2.6, rotation: -14, svgOrigin: '75 77' }, { scale: 1, rotation: 0, svgOrigin: '75 77', duration: .8, ease: 'elastic.out(1,.5)' });
+  level = now;
+});
 
 /* ---------- Penalty kick ---------- */
 let goals = 0, shots = 0, kicking = false;
