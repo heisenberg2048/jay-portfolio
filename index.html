@@ -232,7 +232,7 @@ footer{background:var(--deep);color:var(--mist);padding-block:28px;font-size:15p
 <form id="ticket"><label for="who">Your name<input id="who" autocomplete="name" required></label>
 <label for="about">What's it about?<select id="about"><option>A job opportunity</option><option>A project or collaboration</option><option>Just saying hello</option></select></label>
 <label for="body">Message<textarea id="body" required></textarea></label>
-<div class="row"><button class="btn">Write the email</button><button class="btn line" type="button" id="copy">Copy message</button></div><p id="msg" role="status">Opens your email app with the message filled in.</p></form></div></section>
+<div class="row"><button class="btn">Write the email</button><button class="btn line" type="button" id="copy">Copy message</button></div><p id="msg" role="status">Opens a Gmail draft with the message filled in, or your email app on a phone.</p></form></div></section>
 </main>
 <footer><div class="wrap">Jay Prakash Mandal, 2026</div></footer>
 
@@ -392,10 +392,17 @@ form.onsubmit = e => {
   form.querySelector('.stamp')?.remove();
   const s = document.createElement('span'); s.className = 'stamp'; s.textContent = 'Ready'; form.append(s);
   if (move) G.from(s, { scale: 3, opacity: 0, duration: .28, ease: 'power4.in' });
-  $('msg').textContent = 'Your email is written. Press send in your email app, or copy the message if nothing opened.';
-  const a = document.createElement('a');
-  a.href = `mailto:erjaymandal@gmail.com?subject=${encodeURIComponent($('about').value + ' from ' + $('who').value.trim())}&body=${encodeURIComponent(text())}`;
-  a.click();
+  const subject = encodeURIComponent($('about').value + ' from ' + $('who').value.trim()), body = encodeURIComponent(text());
+  const app = document.createElement('a'), gmail = document.createElement('a');
+  app.href = `mailto:erjaymandal@gmail.com?subject=${subject}&body=${body}`;
+  app.textContent = 'Open your email app';
+  gmail.href = `https://mail.google.com/mail/?view=cm&fs=1&to=erjaymandal@gmail.com&su=${subject}&body=${body}`;
+  gmail.textContent = 'Open in Gmail';
+  gmail.target = '_blank'; gmail.rel = 'noopener';
+  // Phones always have a mail app; many computers don't, so use Gmail in the browser there.
+  const phone = matchMedia('(pointer: coarse)').matches, first = phone ? app : gmail, other = phone ? gmail : app;
+  $('msg').replaceChildren('Your email is written. Press send to finish. Nothing opened? ', other, ' or copy the message.');
+  first.click();
 };
 $('copy').onclick = async () => {
   if (!form.reportValidity()) return;
