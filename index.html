@@ -117,23 +117,24 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 .case figure{background:var(--deep);padding:clamp(8px,2vw,24px)}
 .case svg{display:block;width:100%;max-height:66vh}
 .case text{font:600 17px "Instrument Sans",sans-serif;text-anchor:middle;dominant-baseline:central}
+.soon{display:inline-block;margin-top:16px;padding:4px 12px;background:var(--paper);color:var(--deep);font-weight:650;font-size:15px}
 .edge{fill:none;stroke:var(--mist);stroke-width:2.5}
 @media(min-width:861px) and (min-height:620px) and (prefers-reduced-motion:no-preference){.js .case{height:185vh}.js .case .in2{position:sticky;top:64px;height:calc(100vh - 64px);padding-block:0}}
 @media(max-width:860px){.case .in2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="work" id="work"><div class="wrap"><h2>Three systems I'm proud of</h2></div>
+<section class="work" id="work"><div class="wrap"><h2>Three systems I build and own</h2></div>
 <article class="case"><div class="wrap in2"><div><h3>AI agents that settle support requests</h3>
 <p>Support agents for missed-class queries, membership start-date edits and device deregistration.</p>
-<ul class="pt"><li>Cut human agents' handling time by 50%</li><li>Brought running costs down with token caching and evals across several models</li></ul></div>
-<figure><svg viewBox="0 0 440 440" data-d="agents" role="img" aria-label="A customer message goes to an AI agent, which handles no-shows, start dates or devices, and the ticket is resolved"></svg></figure></div></article>
-<article class="case"><div class="wrap in2"><div><h3>One backend behind every support ticket</h3>
-<p>I designed the backend for all ticketing workflows and connected it to Sprinklr through APIs and webhooks.</p>
-<ul class="pt"><li>Keeps cases, messages and comments in sync across support systems</li><li>Made 45% real-time automated resolution possible during my internship</li></ul></div>
-<figure><svg viewBox="0 0 440 440" data-d="backend" role="img" aria-label="Sprinklr cases, messages and comments flow through webhooks and APIs into one ticketing backend that serves the support systems"></svg></figure></div></article>
-<article class="case"><div class="wrap in2"><div><h3>From n8n workflows to production LangChain</h3>
-<p>I moved the complete AI-agent workflow out of n8n and into a LangChain codebase built for production.</p>
-<ul class="pt"><li>Removed the external orchestration dependency</li><li>Added evaluation and audit pipelines, so agent behaviour can be checked</li></ul></div>
-<figure><svg viewBox="0 0 440 440" data-d="chain" role="img" aria-label="An n8n workflow is migrated to a LangChain agent, which feeds an evaluation pipeline and an audit pipeline"></svg></figure></div></article>
+<ul class="pt"><li>Cut human agents' handling time by 50%</li><li>Brought running costs down with token caching and evals across several models</li><li>Moved from n8n to a LangChain codebase, with pipelines that evaluate and audit the agents</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="agents" role="img" aria-label="A customer message goes to an AI agent, which handles no-shows, start dates or devices. The ticket is resolved, then evaluated and audited"></svg></figure></div></article>
+<article class="case"><div class="wrap in2"><div><h3>Partner settlements without the spreadsheets</h3><span class="soon">Launching soon</span>
+<p>An engine that automates revenue-share settlements for personal training across 100 centres.</p>
+<ul class="pt"><li>I own delivery end to end, from aligning stakeholders to the backend</li><li>Rate cards are configurable</li><li>Set to replace manual Excel workflows</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="settle" role="img" aria-label="Personal training and rate cards feed a settlement engine, which works out the revenue share and settles with 100 centres"></svg></figure></div></article>
+<article class="case"><div class="wrap in2"><div><h3>Group classes for corporate members at partner gyms</h3><span class="soon">Launching soon</span>
+<p>A B2B booking system that carries a member from reserving a spot to checking in at the gym. I own its delivery end to end.</p>
+<ul class="pt"><li>Handles waitlists, booking cutoffs and no-show penalties</li><li>Records attendance by QR code</li><li>Lets partner gyms see their bookings</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="booking" role="img" aria-label="A corporate member makes a class booking, which goes through waitlist, cutoff and no-show rules, then QR attendance, and is visible to the partner gym"></svg></figure></div></article>
 </section>
 
 <style>
@@ -183,13 +184,11 @@ button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px s
 <section class="paper band" id="experience"><div class="wrap">
 <h2>Two internships, then a full-time seat</h2>
 <ul class="tl" id="tl"><li class="rail" aria-hidden="true" style="padding:0;display:block"><i></i></li>
-<li><div><h3>Software engineer</h3><time>Curefit, July 2025 to now</time></div><ul class="jobs">
-<li><b>Partner settlement engine</b>I own delivery end to end, from stakeholders to backend: automated revenue-share settlements for personal training at 100 centres, with configurable rate cards. Set to replace manual Excel work.</li>
-<li><b>B2B class booking</b>I own delivery end to end: class booking for partner gyms, with waitlist, cutoff and no-show rules. Set to replace coordination over WhatsApp.</li>
+<li><div><h3>Software engineer</h3><time>Curefit, July 2025 to now</time><p style="margin-top:10px;max-width:20em">Alongside the three systems above.</p></div><ul class="jobs">
 <li><b>Operations ticketing agent</b>Turns issues customers report into 2,300 operations tickets a month and tags the team that should fix each one.</li>
 <li><b>Support policy revamp</b>Led the backend move from pause days to a system-pause model, preventing revenue leakage.</li></ul></li>
 <li><div><h3>Software engineer intern</h3><time>Curefit, January to July 2025</time></div><ul class="jobs">
-<li><b>Unified ticketing backend</b>Designed the system behind every support ticket, including its Sprinklr integration.</li>
+<li><b>Unified ticketing backend</b>Designed the backend for all ticketing workflows and connected it to Sprinklr through APIs and webhooks, covering cases, messages and comments. It enabled 45% real-time automated resolution.</li>
 <li><b>Energy management APIs</b>Matched temperature, humidity and CO₂ data from three vendors with class schedules, so 100+ centres control their climate automatically.</li></ul></li>
 <li><div><h3>Software engineer intern</h3><time>Curefit, May to July 2024</time></div><ul class="jobs">
 <li><b>Ticket de-duplication</b>Built issue templates and matching logic for the internal ticketing platform, cutting duplicate tickets by 60%.</li></ul></li>
@@ -280,12 +279,12 @@ if (RESUME) { $('resume').href = RESUME; $('resume').hidden = false; }
 
 /* ---------- Diagrams: nodes are [x, y, width, label, colour], edges join node indexes ---------- */
 const D = {
-  agents: { n: [[220,42,210,'Customer message','p'],[220,152,150,'AI agent','k'],[78,270,132,'No-show','m'],[220,270,132,'Start date','m'],[362,270,132,'Device','m'],[220,392,190,'Resolved','w']],
-    e: [[0,1],[1,2],[1,3],[1,4],[2,5],[3,5],[4,5]] },
-  backend: { n: [[78,46,132,'Cases','p'],[220,46,132,'Messages','p'],[362,46,132,'Comments','p'],[220,160,240,'APIs and webhooks','m'],[220,276,240,'Ticketing backend','k'],[220,392,210,'Support systems','w']],
-    e: [[0,3],[1,3],[2,3],[3,4],[4,5]] },
-  chain: { n: [[220,46,190,'n8n workflow','g'],[220,186,220,'LangChain agent','k'],[110,300,180,'Evaluation','m'],[330,300,180,'Audit','m'],[220,398,190,'Production','w']],
-    e: [[0,1],[1,2],[1,3],[2,4],[3,4]] }
+  agents: { n: [[220,34,210,'Customer message','p'],[220,126,150,'AI agent','k'],[78,220,132,'No-show','m'],[220,220,132,'Start date','m'],[362,220,132,'Device','m'],[220,314,190,'Resolved','w'],[220,406,230,'Evaluation and audit','k']],
+    e: [[0,1],[1,2],[1,3],[1,4],[2,5],[3,5],[4,5],[5,6]] },
+  settle: { n: [[112,46,190,'Personal training','p'],[328,46,190,'Rate cards','p'],[220,166,220,'Settlement engine','k'],[220,282,190,'Revenue share','m'],[220,398,220,'100 centres settled','w']],
+    e: [[0,2],[1,2],[2,3],[3,4]] },
+  booking: { n: [[220,34,210,'Corporate member','p'],[220,126,190,'Class booking','k'],[78,220,132,'Waitlist','m'],[220,220,132,'Cutoff','m'],[362,220,132,'No-show','m'],[220,314,190,'QR attendance','k'],[220,406,230,'Visible to the partner','w']],
+    e: [[0,1],[1,2],[1,3],[1,4],[2,5],[3,5],[4,5],[5,6]] }
 };
 const C = { p:['#ff8494','#081c1f'], k:['#2b6a67','#f5eddd'], m:['#17403f','#f5eddd'], w:['#f5eddd','#081c1f'], g:['#0d282b','#a5c4bf'] };
 document.querySelectorAll('svg[data-d]').forEach(svg => {
