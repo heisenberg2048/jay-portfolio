@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jay Prakash Mandal</title>
+<meta name="claude:search" content="Personal portfolio website of a software engineer working on backend and AI systems. Visitors click support tickets and watch a machine resolve them, scroll through results, case studies, experience and contest ratings, and draft an email. Dark petrol ground with pink and paper-coloured raffle tickets. Also called a developer portfolio or resume site.">
+<meta name="description" content="Jay Prakash Mandal, software engineer. AI support agents and backend systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#0d282b;--deep:#081c1f;--raise:#17403f;--paper:#f5eddd;--pink:#ff8494;--mist:#a5c4bf;--show:Anybody,"Arial Black",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:var(--show);line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,60px);font-weight:800;font-stretch:115%}
+h3{font-size:clamp(23px,2.6vw,32px);font-weight:750;font-stretch:108%}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(72px,10vw,136px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--pink);color:var(--deep);font:650 16px "Instrument Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:#ffa3af}.btn:active{transform:translateY(2px)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.line:hover{background:#ffffff1a}
+.paper{background:var(--paper);color:var(--deep)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:50;background:var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.top a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.top>div>a{font:800 18px var(--show);font-stretch:110%;white-space:nowrap}
+.top nav{display:flex;gap:clamp(14px,2.4vw,32px);font-size:16px}
+.top nav a:hover{text-decoration:underline}
+@media(max-width:620px){.top nav a:not(.k){display:none}}
+
+.hero{position:relative;overflow:clip;background:radial-gradient(60% 70% at 74% 42%,#1d5352 0,#0d282b00 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(20px,4vw,64px);align-items:center;min-height:min(calc(100svh - 64px),860px)}
+.hero h1{font-size:clamp(46px,6.5vw,92px);font-weight:900;font-stretch:112%;line-height:.93;letter-spacing:-.01em}
+.hero h1 span{display:block}
+.lead{font-size:clamp(19px,1.8vw,23px);line-height:1.42;max-width:31em;margin-top:26px}
+.sub{color:var(--mist);margin-top:12px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stage{position:relative;height:clamp(540px,78svh,700px);--slot:55%}
+.lay{position:absolute;inset:0}
+.lay.in{clip-path:inset(-400px -400px 45% -400px)}
+.lay.out{clip-path:inset(55% -400px -400px -400px);pointer-events:none}
+.tk{position:absolute;left:0;top:0;width:264px;height:112px;padding:15px 24px;border:0;text-align:left;font:550 16px/1.3 "Instrument Sans",sans-serif;color:var(--deep);background:var(--pink);display:block;will-change:transform;
+-webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 96%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 96%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle 9px at 0 50%,#0000 96%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 96%,#000) 100% 0/51% 100% no-repeat}
+button.tk{cursor:pointer}
+.tk::after{content:"";position:absolute;inset:5px 14px;border:1.5px solid #081c1f38;pointer-events:none}
+.tk b{display:block;font:700 14px var(--show);font-stretch:95%;margin-bottom:5px}
+button.tk:hover{filter:brightness(1.08)}
+button.tk:focus-visible{outline:none}button.tk:focus-visible::after{border:3px solid var(--deep)}
+.tk.done{background:var(--paper)}
+.stamp{position:absolute;right:20px;bottom:12px;padding:3px 9px;border:2.5px solid #0f6a62;color:#0f6a62;font:850 16px var(--show);font-stretch:110%;transform:rotate(-7deg);background:var(--paper)}
+.mach{position:absolute;left:50%;top:55%;width:min(400px,100%);height:112px;transform:translate(-50%,-50%);z-index:5;background:linear-gradient(#2b6a67,#1b4a49);border-top:3px solid #5b9d96;box-shadow:0 18px 0 -6px #06181a80;display:grid;align-content:center;padding:0 22px;border-radius:10px}
+.mach::before,.mach::after{content:"";position:absolute;left:50%;width:300px;max-width:88%;height:9px;transform:translateX(-50%);background:#051214;border-radius:5px}
+.mach::before{top:5px}.mach::after{bottom:6px}
+.scr{background:#071a1c;border-radius:5px;padding:10px 14px;display:flex;gap:12px;align-items:center;min-height:56px;font-size:16px;line-height:1.25}
+.lamp{flex:none;width:12px;height:12px;border-radius:50%;background:var(--mist);transition:background .2s}
+.busy .lamp{background:var(--pink)}
+.ctl{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--mist);z-index:6}
+.ctl button{background:var(--ink);color:var(--paper);border:0;box-shadow:inset 0 0 0 1.5px var(--mist);min-height:44px;padding:0 18px;font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:34px 28px}.stage{height:590px;margin-top:14px}.lay.in{clip-path:inset(-22px -400px 45% -400px)}.hero h1{font-size:clamp(46px,13.5vw,92px)}}
+</style>
+<header class="top"><div class="wrap"><a href="#home">Jay Mandal</a><nav aria-label="Sections"><a href="#work" class="k">Work</a><a href="#experience">Experience</a><a href="#contests">Contests</a><a href="#contact" class="k">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div>
+<h1 id="name"><span>Jay</span><span>Prakash</span><span>Mandal</span></h1>
+<p class="lead">I build AI agents and backend systems that resolve support tickets in minutes instead of hours.</p>
+<p class="sub">Software engineer at Curefit, India</p>
+<div class="acts"><a class="btn" href="#contact">Get in touch</a><a class="btn line" id="resume" hidden>Download resume</a><a class="btn line" href="https://github.com/heisenberg2048">GitHub</a></div>
+</div>
+<div class="stage" id="stage" role="group" aria-label="Simulated support tickets being resolved">
+<div class="lay in" id="layIn"></div><div class="lay out" id="layOut"></div>
+<div class="mach" id="mach"><div class="scr"><i class="lamp"></i><span id="status">Pick a ticket and I'll resolve it</span></div></div>
+<div class="ctl"><span>A simulation. <span id="count">0</span> resolved so far</span><button id="pause">Pause</button></div>
+</div>
+</div></section>
+
+<style>
+.imp{background:var(--pink);color:var(--deep)}
+.imp h2{max-width:15em}
+.rows{margin-top:clamp(36px,5vw,68px)}
+.rows>li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(20px,4vw,64px);align-items:center;padding-block:clamp(20px,2.6vw,34px);border-top:2px solid var(--deep)}
+.rows strong{font:900 clamp(42px,6.4vw,88px)/.95 var(--show);font-stretch:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rows p{font-size:18px;margin-bottom:12px}.rows b{font-weight:700}
+.bar{height:26px;box-shadow:inset 0 0 0 2px var(--deep);position:relative}
+.bar i{position:absolute;inset:0;background:var(--deep);transform-origin:0 50%;transform:scaleX(var(--v))}
+@media(max-width:700px){.rows>li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="imp band" id="impact"><div class="wrap">
+<h2>What changed for Curefit's support team</h2>
+<ul class="rows" id="rows">
+<li><strong data-k="t" data-a="180" data-b="2">2 min</strong><div><p><b>First response.</b> It used to take 3 hours.</p><div class="bar"><i style="--v:.011"></i></div></div></li>
+<li><strong data-k="t" data-a="1800" data-b="20">20 min</strong><div><p><b>Closing a ticket.</b> It used to take 30 hours.</p><div class="bar"><i style="--v:.011"></i></div></div></li>
+<li><strong data-k="p" data-a="45" data-b="75">75%</strong><div><p><b>Resolved automatically.</b> Up from 45% before the AI agents.</p><div class="bar"><i style="--v:.75"></i></div></div></li>
+<li><strong data-k="n" data-a="60" data-b="80">80</strong><div><p><b>Customer satisfaction (CSAT).</b> It started below 60.</p><div class="bar"><i style="--v:.8"></i></div></div></li>
+</ul></div></section>
+
+<style>
+.work{padding-top:clamp(72px,10vw,136px)}
+.case .in2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(44px,6vw,72px)}
+.case p{margin-top:18px;max-width:34em;font-size:18px}
+.case .pt{margin-top:22px;display:grid;gap:10px;max-width:34em;color:var(--mist)}
+.case .pt li{padding-left:24px;position:relative}
+.case .pt li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:8px;background:var(--pink)}
+.case figure{background:var(--deep);padding:clamp(8px,2vw,24px)}
+.case svg{display:block;width:100%;max-height:66vh}
+.case text{font:600 17px "Instrument Sans",sans-serif;text-anchor:middle;dominant-baseline:central}
+.edge{fill:none;stroke:var(--mist);stroke-width:2.5}
+@media(min-width:861px) and (min-height:620px) and (prefers-reduced-motion:no-preference){.js .case{height:185vh}.js .case .in2{position:sticky;top:64px;height:calc(100vh - 64px);padding-block:0}}
+@media(max-width:860px){.case .in2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="work" id="work"><div class="wrap"><h2>Three systems I'm proud of</h2></div>
+<article class="case"><div class="wrap in2"><div><h3>AI agents that settle support requests</h3>
+<p>Support agents for missed-class queries, membership start-date edits and device deregistration.</p>
+<ul class="pt"><li>Cut human agents' handling time by 50%</li><li>Took automated resolution from under half of tickets to three in four</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="agents" role="img" aria-label="A customer message goes to an AI agent, which handles no-shows, start dates or devices, and the ticket is resolved"></svg></figure></div></article>
+<article class="case"><div class="wrap in2"><div><h3>One backend behind every support ticket</h3>
+<p>I designed the backend for all ticketing workflows and connected it to Sprinklr through APIs and webhooks.</p>
+<ul class="pt"><li>Keeps cases, messages and comments in sync across support systems</li><li>Made 45% real-time automated resolution possible during my internship</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="backend" role="img" aria-label="Sprinklr cases, messages and comments flow through webhooks and APIs into one ticketing backend that serves the support systems"></svg></figure></div></article>
+<article class="case"><div class="wrap in2"><div><h3>From n8n workflows to production LangChain</h3>
+<p>I moved the complete AI-agent workflow out of n8n and into a LangChain codebase built for production.</p>
+<ul class="pt"><li>Removed the external orchestration dependency</li><li>Added evaluation and audit pipelines, so agent behaviour can be checked</li></ul></div>
+<figure><svg viewBox="0 0 440 440" data-d="chain" role="img" aria-label="An n8n workflow is migrated to a LangChain agent, which feeds an evaluation pipeline and an audit pipeline"></svg></figure></div></article>
+</section>
+
+<style>
+.tl{position:relative;margin-top:clamp(36px,5vw,64px)}
+.tl>li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px clamp(24px,4vw,64px);padding:0 0 clamp(44px,5vw,72px) 44px;position:relative}
+.tl>li:last-child{padding-bottom:0}
+.tl>li::before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 3px var(--deep);z-index:2}
+.tl>.rail::before{display:none}.rail{position:absolute;left:8px;top:12px;bottom:40px;width:4px;background:#081c1f26}.rail i{display:block;height:100%;background:var(--deep);transform-origin:50% 0}
+.tl time{display:block;margin-top:8px;font-size:16px}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(20px,3vw,44px)}
+.jobs b{display:block;font-size:18px;margin-bottom:3px}
+.tool{margin-top:clamp(52px,7vw,88px);border-top:2px solid var(--deep);padding-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px 32px}
+.tool dt{font-weight:700;margin-bottom:4px}
+@media(max-width:860px){.tl>li{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.jobs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="paper band" id="experience"><div class="wrap">
+<h2>Two internships, then a full-time seat</h2>
+<ul class="tl" id="tl"><li class="rail" aria-hidden="true" style="padding:0;display:block"><i></i></li>
+<li><div><h3>Software engineer</h3><time>Curefit, July 2025 to now</time></div><ul class="jobs">
+<li><b>Operations ticketing agent</b>Creates tickets from plain-language queries and tags the right team, so gym issues reach someone who can fix them.</li>
+<li><b>Sprinklr AI assistant</b>Uses internal APIs, operating procedures and n8n automation to resolve customer queries at scale.</li>
+<li><b>Camera access approvals</b>A role-based flow that replaced WhatsApp and email requests and removed manual IT work.</li>
+<li><b>Support policy revamp</b>Led the backend move from pause days to a system-pause model, preventing revenue leakage.</li></ul></li>
+<li><div><h3>Software engineer intern</h3><time>Curefit, January to July 2025</time></div><ul class="jobs">
+<li><b>Energy management APIs</b>Shared class schedules, ideal temperatures and utilisation with 75F, so Cult centres control their climate automatically.</li>
+<li><b>Identity migration</b>Led the internal ops platform's switch from email to user ID, so accounts no longer fail when an email changes.</li></ul></li>
+<li><div><h3>Software engineer intern</h3><time>Curefit, May to July 2024</time></div><ul class="jobs">
+<li><b>Ticket de-duplication</b>Issue templates and matching logic that cut duplicate tickets by 60%.</li>
+<li><b>Asset-level ticketing</b>Connected gym equipment to its maintenance tickets and running costs.</li></ul></li>
+<li><div><h3>B.Tech in Information Technology</h3><time>IIIT Allahabad, 2021 to 2025</time></div><p>Graduated with a CGPA of 8.86.</p></li></ul>
+<dl class="tool"><div><dt>Languages</dt><dd>Java, Python, C++, JavaScript, TypeScript, SQL</dd></div><div><dt>Backend</dt><dd>Spring Boot, Node.js, Express.js, REST APIs, webhooks, JDBC</dd></div><div><dt>AI</dt><dd>LangChain, Langfuse, AI agents, prompt engineering, agent evaluation</dd></div><div><dt>Data and tools</dt><dd>MySQL, MongoDB, Git, GitHub, n8n, Sprinklr</dd></div></dl>
+</div></section>
+
+<style>
+.cp{display:grid;gap:18px;margin-top:clamp(32px,4vw,56px)}
+.stub{display:grid;grid-template-columns:minmax(0,1fr) 190px;color:var(--deep);text-decoration:none}
+.stub>div{background:var(--paper);padding:clamp(20px,2.6vw,34px);transition:transform .45s cubic-bezier(.2,1.5,.4,1),background .2s}
+.stub .m{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 28px;align-items:center}
+.stub strong{display:block;font:900 clamp(46px,7vw,92px)/.9 var(--show);font-stretch:112%;font-variant-numeric:tabular-nums}
+.stub .m span{font-weight:650;font-size:18px;display:block;margin-bottom:8px}
+.stub .t{background:var(--pink);border-left:3px dashed var(--ink);display:grid;align-content:center;font-weight:650;transform-origin:0 100%;text-decoration:underline;text-underline-offset:4px}
+.stub:hover .t,.stub:focus-visible .t{transform:translate(12px,2px) rotate(4deg)}
+.note{color:var(--mist);margin-top:14px;max-width:38em}
+@media(max-width:760px){.stub{grid-template-columns:minmax(0,1fr)}.stub .m{grid-template-columns:minmax(0,1fr)}.stub .t{border-left:0;border-top:3px dashed var(--ink);padding-block:14px;transform-origin:0 0}.stub:hover .t{transform:translateY(6px) rotate(1.5deg)}}
+</style>
+<section class="band" id="contests"><div class="wrap">
+<h2>I also solve problems against the clock</h2><p class="note">Contest ranks below are global, in fields of more than 20,000 people.</p>
+<div class="cp">
+<a class="stub" href="https://leetcode.com/u/__ITACHI/"><div class="m"><div><span>LeetCode Knight, top 2.35% worldwide</span><strong data-n="2012">2012</strong></div><p>Ranked 590, 1036 and 1071 in weekly and biweekly contests.</p></div><div class="t">See LeetCode</div></a>
+<a class="stub" href="https://www.codechef.com/users/itsjay_987"><div class="m"><div><span>CodeChef 4-star</span><strong data-n="1815">1815</strong></div><p>Ranked 60 in Div 3, and 158 and 256 in Div 2.</p></div><div class="t">See CodeChef</div></a>
+<a class="stub" href="https://codeforces.com/profile/Itachi_0f_the_Sharingan"><div class="m"><div><span>Codeforces Specialist</span><strong data-n="1516">1516</strong></div><p>Ranked 573 in Div 3, and 1085 and 1180 in Div 2.</p></div><div class="t">See Codeforces</div></a>
+</div></div></section>
+
+<style>
+.off{background:var(--deep)}
+.bento{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,60px);margin-top:clamp(32px,4vw,56px)}
+.pitch{position:relative;aspect-ratio:7/5;background:repeating-linear-gradient(90deg,#1f7a5c 0 12.5%,#24866a 12.5% 25%);overflow:hidden}
+.pitch svg{position:absolute;inset:0;width:100%;height:100%}
+.ball{position:absolute;left:50%;top:80%;width:56px;height:56px;margin:-28px;padding:0;border:0;background:none;cursor:pointer;border-radius:50%}
+.ball svg{position:static;display:block}
+.keep{position:absolute;left:50%;top:21%;width:12%;height:15%;margin-left:-6%}
+.pitch output{position:absolute;left:18px;bottom:14px;font-weight:650}
+.bento h3{margin-bottom:8px}.bento .cap{margin-top:18px}
+.wins{display:grid;align-content:space-between;gap:28px}.wins>li{border-top:2px solid var(--mist);padding-top:20px}
+.wins a{display:inline-flex;align-items:center;min-height:44px;color:var(--pink)}
+@media(max-width:860px){.bento{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="off band" id="beyond"><div class="wrap"><h2>Away from the keyboard, mostly</h2>
+<div class="bento"><div><div class="pitch" id="pitch">
+<svg viewBox="0 0 700 500" aria-hidden="true" fill="none" stroke="#f5eddd" stroke-width="5"><path d="M0 178h700M130 178v170h440V178M255 348a100 66 0 0 0 190 0"/><g stroke="#f5eddd66" stroke-width="2"><path d="M210 88h280M210 118h280M210 148h280M245 60v118M280 60v118M315 60v118M350 60v118M385 60v118M420 60v118M455 60v118"/></g><path d="M208 178V58h284v120" stroke-width="9"/></svg>
+<div class="keep" id="keep"><svg viewBox="0 0 84 76" aria-hidden="true"><path d="M8 8 30 30h24L76 8" stroke="#ff8494" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M28 28h28v30H28z" fill="#ff8494"/><path d="M34 56v18M50 56v18" stroke="#081c1f" stroke-width="10"/><circle cx="42" cy="14" r="11" fill="#f5eddd"/></svg></div>
+<button class="ball" id="ball" aria-label="Take a penalty"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="22" fill="#f5eddd"/><path d="m28 18 10 7-4 12H22l-4-12zM28 6v12M38 25l11-4M34 37l7 9M22 37l-7 9M18 25 7 21" fill="#081c1f" stroke="#081c1f" stroke-width="2.5"/></svg></button>
+<output id="score">Click the ball to take a penalty</output></div>
+<div class="cap"><h3>Captain, IIITA football team</h3><p>Led the side in inter-college tournaments, from match strategy to mentoring players.</p></div></div>
+<ul class="wins"><li><h3>Won Fitathlon 3.0</h3><p>Cult.fit's company-wide AI innovation hackathon.</p><a href="https://www.linkedin.com/posts/cult.fit_fitathlon-30-activity-7338469939516792832--_Bd">Read the announcement</a></li>
+<li><h3>Won Out of Context</h3><p>A design hackathon against colleges from across the northern region.</p><a href="https://www.instagram.com/p/CynXskDrMnP/">See the post</a></li>
+<li><h3>Ran the fest's media team</h3><p>Headed social campaigns, event promotion and content strategy for IIITA's cultural fest.</p></li></ul></div>
+</div></section>
+
+<style>
+.con{background:var(--pink);color:var(--deep)}
+.con .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+.con .big{display:inline-block;margin-top:24px;font-weight:650;font-size:clamp(19px,2vw,24px);overflow-wrap:anywhere}
+.lk{display:flex;gap:24px;margin-top:14px}.lk a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+form{background:var(--paper);padding:clamp(24px,3.4vw,44px);display:grid;gap:18px;position:relative;--c:radial-gradient(circle 15px at 0 50%,#0000 97%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 15px at 100% 50%,#0000 97%,#000) 100% 0/51% 100% no-repeat;-webkit-mask:var(--c);mask:var(--c)}
+label{font-weight:650;display:grid;gap:6px}
+input,select,textarea{font:400 17px "Instrument Sans",sans-serif;color:var(--deep);background:#fff;border:2px solid var(--deep);border-radius:0;padding:11px 13px;width:100%;min-height:48px;color-scheme:light}
+textarea{resize:vertical;min-height:120px}
+form .btn{background:var(--deep);color:var(--paper)}form .btn:hover{background:#17403f}form .btn.line{background:none;color:var(--deep)}
+form .stamp{font-size:clamp(24px,3vw,34px);right:26px;top:22px;bottom:auto;border-width:4px;z-index:3}
+.row{display:flex;flex-wrap:wrap;gap:10px}#msg{min-height:1.5em}
+footer{background:var(--deep);color:var(--mist);padding-block:28px;font-size:15px}
+@media(max-width:860px){.con .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="con band" id="contact"><div class="wrap"><div><h2>Open a ticket with me</h2><p style="margin-top:18px;font-size:19px;max-width:28em">Have a backend or AI role, or a problem worth talking through? This one goes straight to a human.</p>
+<a class="big" href="mailto:erjaymandal@gmail.com">erjaymandal@gmail.com</a><div class="lk"><a href="https://www.linkedin.com/in/jay-prakash-mandal-5bbb49198/">LinkedIn</a><a href="https://github.com/heisenberg2048">GitHub</a></div></div>
+<form id="ticket"><label for="who">Your name<input id="who" autocomplete="name" required></label>
+<label for="about">What's it about?<select id="about"><option>A job opportunity</option><option>A project or collaboration</option><option>Just saying hello</option></select></label>
+<label for="body">Message<textarea id="body" required></textarea></label>
+<div class="row"><button class="btn">Write the email</button><button class="btn line" type="button" id="copy">Copy message</button></div><p id="msg" role="status">Opens your email app with the message filled in.</p></form></div></section>
+</main>
+<footer><div class="wrap">Jay Prakash Mandal, 2026</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+// Name your resume file here to show the download button.
+const RESUME = 'Jay-Prakash-Mandal-Resume.pdf';
+const $ = id => document.getElementById(id);
+const G = window.gsap, still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const move = G && window.ScrollTrigger && !still;
+if (RESUME) { $('resume').href = RESUME; $('resume').download = ''; $('resume').hidden = false; }
+
+/* ---------- Diagrams: nodes are [x, y, width, label, colour], edges join node indexes ---------- */
+const D = {
+  agents: { n: [[220,42,210,'Customer message','p'],[220,152,150,'AI agent','k'],[78,270,132,'No-show','m'],[220,270,132,'Start date','m'],[362,270,132,'Device','m'],[220,392,190,'Resolved','w']],
+    e: [[0,1],[1,2],[1,3],[1,4],[2,5],[3,5],[4,5]] },
+  backend: { n: [[78,46,132,'Cases','p'],[220,46,132,'Messages','p'],[362,46,132,'Comments','p'],[220,160,240,'APIs and webhooks','m'],[220,276,240,'Ticketing backend','k'],[220,392,210,'Support systems','w']],
+    e: [[0,3],[1,3],[2,3],[3,4],[4,5]] },
+  chain: { n: [[220,46,190,'n8n workflow','g'],[220,186,220,'LangChain agent','k'],[110,300,180,'Evaluation','m'],[330,300,180,'Audit','m'],[220,398,190,'Production','w']],
+    e: [[0,1],[1,2],[1,3],[2,4],[3,4]] }
+};
+const C = { p:['#ff8494','#081c1f'], k:['#2b6a67','#f5eddd'], m:['#17403f','#f5eddd'], w:['#f5eddd','#081c1f'], g:['#0d282b','#a5c4bf'] };
+document.querySelectorAll('svg[data-d]').forEach(svg => {
+  const { n, e } = D[svg.dataset.d], h = 26;
+  const path = ([a, b]) => { const A = n[a], B = n[b], y1 = A[1] + h, y2 = B[1] - h, m = (y1 + y2) / 2; return `M${A[0]} ${y1}C${A[0]} ${m} ${B[0]} ${m} ${B[0]} ${y2}`; };
+  svg.innerHTML = e.map(x => `<path class="edge" data-to="${x[1]}" pathLength="1" d="${path(x)}"/>`).join('')
+    + (still ? '' : e.map((x, i) => `<rect class="dot" x="-8" y="-5" width="16" height="10" fill="#ff8494"><animateMotion dur="2.4s" begin="${-(i % 3) * .8}s" repeatCount="indefinite" path="${path(x)}"/></rect>`).join(''))
+    + n.map(([x, y, w, t, c]) => { const l = x - w / 2, r = x + w / 2; return `<g class="node"><path d="M${l} ${y-h}H${r}V${y-7}a7 7 0 0 0 0 14V${y+h}H${l}V${y+7}a7 7 0 0 0 0-14z" fill="${C[c][0]}" ${c === 'g' ? 'stroke="#a5c4bf" stroke-width="2" stroke-dasharray="6 5"' : ''}/><text x="${x}" y="${y}" fill="${C[c][1]}">${t}</text></g>`; }).join('');
+});
+
+/* ---------- Scroll-driven motion ---------- */
+if (move) {
+  G.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('js');
+  G.from('#name span', { fontStretch: '50%', duration: 1.1, stagger: .09, ease: 'elastic.out(1,.6)' });
+
+  const time = m => m >= 60 ? Math.round(m / 60) + ' hr' : Math.round(m) + ' min';
+  document.querySelectorAll('#rows>li').forEach(li => {
+    const s = li.querySelector('strong'), i = li.querySelector('i'), k = s.dataset.k, a = +s.dataset.a, b = +s.dataset.b;
+    ScrollTrigger.create({ trigger: li, start: 'top 82%', end: 'top 58%', scrub: true, onUpdate: t => show(t.progress), onRefresh: t => show(t.progress) });
+    function show(p) {
+      const v = k === 't' ? a * Math.pow(b / a, p) : a + (b - a) * p;
+      s.textContent = k === 't' ? time(v) : Math.round(v) + (k === 'p' ? '%' : '');
+      i.style.setProperty('--v', k === 't' ? v / a : v / 100);
+    }
+  });
+
+  document.querySelectorAll('.case').forEach(c => {
+    const nodes = [...c.querySelectorAll('.node')], edges = [...c.querySelectorAll('.edge')];
+    const wide = matchMedia('(min-width:861px) and (min-height:620px)').matches;
+    const tl = G.timeline({ scrollTrigger: { trigger: wide ? c : c.querySelector('figure'), start: wide ? 'top 55%' : 'top 85%', end: wide ? 'bottom 130%' : 'top 20%', scrub: .6 } });
+    G.set(edges, { strokeDasharray: 1, strokeDashoffset: 1 });
+    const seen = new Set();
+    const pop = i => { if (!seen.has(i)) { seen.add(i); tl.from(nodes[i], { opacity: .22, scale: .82, transformOrigin: '50% 50%', duration: .5, ease: 'back.out(2)' }, '>-.15'); } };
+    nodes.forEach((_, i) => { if (!edges.some(e => +e.dataset.to === i)) pop(i); });
+    edges.forEach(e => { tl.to(e, { strokeDashoffset: 0, duration: .5, ease: 'none' }); pop(+e.dataset.to); });
+    tl.from(c.querySelectorAll('.dot'), { opacity: 0, duration: .3 });
+  });
+
+  G.from('.rail i', { scaleY: 0, ease: 'none', scrollTrigger: { trigger: '#tl', start: 'top 65%', end: 'bottom 65%', scrub: true } });
+
+  document.querySelectorAll('[data-n]').forEach(el => {
+    const o = { v: 800 }, end = +el.dataset.n;
+    G.to(o, { v: end, duration: 1.3, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true }, onUpdate: () => el.textContent = Math.round(o.v) });
+  });
+  document.fonts?.ready.then(() => ScrollTrigger.refresh());
+}
+
+/* ---------- Hero: tickets go in unresolved and come out resolved ---------- */
+const T = [
+  ['Missed class', 'Why a no-show? My class was cancelled.', ['Checking the class booking', 'Clearing the no-show']],
+  ['Membership', 'Can my membership start next Monday instead?', ['Checking the membership', 'Moving the start date']],
+  ['Device', 'New phone! Please remove my old one.', ['Finding the old device', 'Deregistering it']],
+  ['Gym issue', 'Treadmill 4 is making a grinding noise.', ['Working out who fixes this', 'Tagging the maintenance team']],
+  ['Gym issue', 'Treadmill 4 again. Still grinding.', ['Seen this one before', 'Merging the duplicate']],
+  ['Camera access', 'I need camera access for my centre.', ['Checking the role', 'Sending it for approval']]
+];
+const stage = $('stage'), IN = $('layIn'), OUT = $('layOut'), W = 264, H = 112;
+const spots = [[.02,.02,-7],[.96,.05,6],[.3,.17,3],[.9,.3,-5],[.04,.32,5]];
+let next = 0, busy = false, paused = still || !G, seenStage = true, count = 0, timer = 0, tl = null;
+const queue = [], pile = [];
+const spotXY = s => ({ x: s[0] * Math.max(0, stage.clientWidth - W), y: s[1] * stage.clientHeight, rotation: s[2] });
+const put = (el, o) => G ? G.set(el, o) : el.style.transform = `translate(${o.x}px,${o.y}px) rotate(${o.rotation}deg)`;
+const tints = ['#ff8494', '#ffa0ac', '#f7717f'];
+function add(si, drop) {
+  const d = T[next % T.length], el = document.createElement('button');
+  el.className = 'tk'; el.style.background = tints[next++ % 3];
+  el.innerHTML = `<b>${d[0]}</b>${d[1]}`;
+  const t = { el, d, si }, p = spotXY(spots[si]);
+  el.onclick = () => run(t);
+  IN.append(el); queue.push(t); put(el, p);
+  if (drop && !still) G.from(el, { y: -260, rotation: p.rotation * 4, duration: .9, ease: 'bounce.out' });
+}
+spots.forEach((_, i) => add(i));
+const say = s => $('status').textContent = s;
+function run(t) {
+  if (busy || !G) return;
+  busy = true; clearTimeout(timer); $('mach').classList.add('busy');
+  queue.splice(queue.indexOf(t), 1); t.el.disabled = true;
+  const cx = (stage.clientWidth - W) / 2, slot = stage.clientHeight * .55, wait = slot - 56 - H - 4, rest = slot + 56 + 16;
+  const out = document.createElement('div');
+  out.className = 'tk done'; out.innerHTML = `<b>${t.d[0]}</b>${t.d[1]}<span class="stamp">Resolved</span>`;
+  OUT.append(out);
+  const stamp = out.lastChild, tilt = (Math.random() - .5) * 7;
+  G.set(out, { x: cx, y: wait }); G.set(stamp, { opacity: 0, scale: 2.4, rotation: -7 }); t.el.style.zIndex = 9;
+  tl = G.timeline({ onComplete() {
+    t.el.remove(); pile.unshift(out); while (pile.length > 4) pile.pop().remove();
+    $('count').textContent = ++count; busy = false; $('mach').classList.remove('busy'); add(t.si, true); plan(900);
+  } });
+  tl.to(t.el, { x: cx, y: wait, rotation: 0, duration: .6, ease: 'power3.inOut' })
+    .call(say, ['Reading the message'])
+    .to({}, { duration: .55 })
+    .call(say, [t.d[2][0]])
+    .to([t.el, out], { y: slot - H / 2, duration: .9, ease: 'power1.inOut' })
+    .call(say, [t.d[2][1]])
+    .to(pile, { y: i => rest + (i + 1) * 17, duration: .6, ease: 'power2.out' }, '+=.3')
+    .to([t.el, out], { y: rest, duration: .8, ease: 'power2.inOut' }, '<')
+    .to(out, { rotation: tilt, duration: .25 })
+    .to(stamp, { opacity: 1, scale: 1, duration: .22, ease: 'power4.in' })
+    .to(out, { y: rest + 5, duration: .07, yoyo: true, repeat: 1 })
+    .call(say, ['Resolved. Next, please']);
+  if (still) tl.progress(1);
+}
+function plan(ms) { clearTimeout(timer); if (!paused && seenStage && !document.hidden) timer = setTimeout(() => !busy && queue[0] && run(queue[0]), ms); }
+$('pause').textContent = paused ? 'Play' : 'Pause';
+$('pause').hidden = still || !G;
+$('pause').onclick = () => { paused = !paused; $('pause').textContent = paused ? 'Play' : 'Pause'; if (busy) tl.paused(paused); else plan(200); };
+const io = new IntersectionObserver(([e]) => { seenStage = e.isIntersecting; if (busy && !paused) tl.paused(!seenStage); else if (!busy) plan(900); });
+io.observe(stage);
+document.addEventListener('visibilitychange', () => plan(900));
+let lastW = stage.clientWidth;
+addEventListener('resize', () => { if (stage.clientWidth === lastW) return; lastW = stage.clientWidth;
+  queue.forEach(t => put(t.el, spotXY(spots[t.si]))); if (G) pile.forEach(p => G.set(p, { x: (lastW - W) / 2 })); });
+
+/* ---------- Penalty kick ---------- */
+let goals = 0, shots = 0, kicking = false;
+$('ball').onclick = () => {
+  if (kicking) return; kicking = true; shots++;
+  const w = $('pitch').clientWidth, h = $('pitch').clientHeight, side = [-1, 0, 1], a = side[Math.random() * 3 | 0], k = side[Math.random() * 3 | 0], saved = a === k;
+  if (!saved) goals++;
+  const end = () => { $('score').textContent = `${saved ? 'Saved!' : 'Goal!'} ${goals} from ${shots}`; };
+  if (!move) { end(); kicking = false; return; }
+  G.timeline({ onComplete: () => kicking = false })
+    .to('#ball', { x: a * w * .145, y: -h * .53, scale: .55, rotation: 540, duration: .5, ease: 'power2.out' })
+    .to('#keep', { x: k * w * .13, rotation: k * 38, duration: .4, ease: 'power2.out' }, .08)
+    .call(end)
+    .to('#ball', saved ? { y: -h * .2, x: a * w * .3, duration: .45 } : { y: -h * .48, duration: .3, ease: 'bounce.out' })
+    .to('#ball,#keep', { x: 0, y: 0, scale: 1, rotation: 0, duration: .5, ease: 'power2.inOut' }, '+=.6');
+};
+
+/* ---------- Contact ticket ---------- */
+const form = $('ticket'), text = () => `Hi Jay,\n\n${$('body').value.trim()}\n\n${$('who').value.trim()}`;
+form.onsubmit = e => {
+  e.preventDefault();
+  form.querySelector('.stamp')?.remove();
+  const s = document.createElement('span'); s.className = 'stamp'; s.textContent = 'Ready'; form.append(s);
+  if (move) G.from(s, { scale: 3, opacity: 0, duration: .28, ease: 'power4.in' });
+  $('msg').textContent = 'Your email is written. Press send in your email app, or copy the message if nothing opened.';
+  const a = document.createElement('a');
+  a.href = `mailto:erjaymandal@gmail.com?subject=${encodeURIComponent($('about').value + ' from ' + $('who').value.trim())}&body=${encodeURIComponent(text())}`;
+  a.click();
+};
+$('copy').onclick = async () => {
+  if (!form.reportValidity()) return;
+  try { await navigator.clipboard.writeText(text()); $('msg').textContent = 'Message copied. Send it to erjaymandal@gmail.com.'; }
+  catch { $('body').select(); $('msg').textContent = 'Copying is blocked here. Your message is selected, so copy it by hand.'; }
+};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
